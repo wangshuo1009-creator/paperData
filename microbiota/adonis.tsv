@@ -1,0 +1,3 @@
+beta_div	R statistic	p_value	Permutation number
+Unweighted Unifrac	0.0459950339854475	0.002	999
+Weighted Unifrac	0.0341823020272374	0.03	999
